@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+/* Photo-based Nordic Steel Blue & Matte Charcoal Theme */
+@theme {
+  --color-blue-50: #F2F5F9;
+  --color-blue-100: #E3EBF3;
+  --color-blue-200: #CBD8E6;
+  --color-blue-300: #A5BCD4;
+  --color-blue-400: #6F92B5;
+  --color-blue-500: #4E749C;
+  --color-blue-600: #3D638A;
+  --color-blue-700: #2F5073;
+  --color-blue-800: #253E59;
+  --color-blue-900: #222834;
+
+  --color-sky-50: #F0F4F8;
+  --color-sky-500: #557B9F;
+  --color-sky-600: #3D638A;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #EDF2F7;
+    color: #1E242B;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  }
+}
+
+/* Custom clean steel-blue scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EDF2F7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A5BCD4;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3D638A;
+}
+
+/* Crisp A4 PDF Print Styles */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-area {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    border-radius: 0 !important;
+  }
+}
