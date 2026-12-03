@@ -5,8 +5,8 @@ import { PRO_CONFIG } from './ProModal';
 // Update your real support email & business info here before KYC submission
 const BUSINESS_INFO = {
   brandName: 'VK Invoice Generator',
-  legalName: 'VK Studio',
-  supportEmail: 'support@yourdomain.com',
+  legalName: 'Vasanthakumar K',
+  supportEmail: 'vkstudmate29@gmail.com',
   location: 'Chennai, India',
   responseTime: '24–48 business hours',
 };

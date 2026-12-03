@@ -173,7 +173,7 @@ export const createInitialInvoice = () => {
       accountName: 'Apex Digital Solutions',
       accountNumber: '50200012345678',
       routingCode: 'HDFC0001234', // IFSC / SWIFT / IBAN
-      upiOrPayLink: 'apexdigital@okhdfcbank',
+      upiOrPayLink: '',
     },
 
     notes: 'Thank you for your business! Please quote the invoice number during bank transfer.',
